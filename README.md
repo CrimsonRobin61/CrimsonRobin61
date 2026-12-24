@@ -1,16 +1,17 @@
-## Hi there 👋
+# Yo, I'm CrimsonRobin61
 
-<!--
-**CrimsonRobin61/CrimsonRobin61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect. Code. Coffee. Repeat.
 
-Here are some ideas to get you started:
+> Network engineer | Go & Docker. Contributing to open source. 🎨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning Russian and Korean
+- 🗣️ Speaks German
+- 📍 Based in Galway Ireland
+- 🎯 Interested in databases and self-hosting
+- C & Linux
+- Bash
+- Java
+- Go & Docker
+- C#
+
+_Happy coding!_
